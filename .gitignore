@@ -1,0 +1,34 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ===== Environment / secrets =====
+.env
+.env.*
+
+# ===== Databases =====
+*.sqlite3
+*.db
+
+# ===== Uploaded / generated data =====
+data/
+uploads/
+*.csv
+
+# ===== Logs =====
+*.log
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ===== NiceGUI =====
+.nicegui/
